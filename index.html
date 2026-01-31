@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+
+    <title>Bill — AI-powered credit card statement insights</title>
+    <meta
+      name="description"
+      content="Upload your end-of-month credit card statement PDF and automatically get clean categories, actionable tips to reduce spend, and a clear view of balances — powered by AI."
+    />
+
+    <meta property="og:title" content="Bill — AI-powered statement insights" />
+    <meta
+      property="og:description"
+      content="Turn credit card statement PDFs into categories, balance clarity, and next-step tips — automatically."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-elevate>
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Bill home">
+          <img class="brand-mark" src="./assets/logo.svg" alt="" />
+          <span class="brand-name">Bill</span>
+          <span class="brand-tag">statement insights</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" type="button" data-nav-toggle aria-controls="nav-links" aria-expanded="false">
+            <span class="nav-toggle-bars" aria-hidden="true"></span>
+            <span class="sr-only">Open menu</span>
+          </button>
+          <div class="nav-links" id="nav-links" data-nav-links>
+            <a href="#features">Features</a>
+            <a href="#how">How it works</a>
+            <a href="#demo">Demo</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#faq">FAQ</a>
+            <a class="btn btn-small btn-ghost" href="#waitlist">Join waitlist</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="pill">
+              Inspired by modern budgeting apps • Built for credit cards • PDF → clarity
+            </p>
+            <h1>
+              Understand your credit card spending and balances —
+              <span class="grad">automatically</span>.
+            </h1>
+            <p class="lede">
+              Upload your end-of-month statement PDF and Bill parses it, categorizes every charge with AI,
+              and generates practical tips to cut spend — plus a clean snapshot of your balances.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn" href="#waitlist">Get early access</a>
+              <button class="btn btn-ghost" type="button" data-scroll-to="#demo">See the demo</button>
+            </div>
+
+            <ul class="hero-bullets" role="list">
+              <li><strong>Auto-categorize</strong> transactions (and learn your custom rules).</li>
+              <li><strong>Actionable tips</strong> based on trends, subscriptions, and spikes.</li>
+              <li><strong>Balance clarity</strong> for statement vs current, due dates, and utilization.</li>
+            </ul>
+
+            <p class="fineprint">
+              No bank login required — start from the statement you already have.
+              <span class="muted">This landing page includes a mock demo (no uploads happen).</span>
+            </p>
+          </div>
+
+          <div class="hero-card" aria-label="Preview of insights">
+            <div class="preview">
+              <div class="preview-header">
+                <div class="preview-title">January statement</div>
+                <div class="preview-chip">Parsed</div>
+              </div>
+              <div class="preview-grid">
+                <div class="kpi">
+                  <div class="kpi-label">Statement balance</div>
+                  <div class="kpi-value">$2,184.33</div>
+                  <div class="kpi-sub">Due Feb 18 • Min $35</div>
+                </div>
+                <div class="kpi">
+                  <div class="kpi-label">Spending this cycle</div>
+                  <div class="kpi-value">$1,492.10</div>
+                  <div class="kpi-sub">+12% vs last month</div>
+                </div>
+              </div>
+              <div class="mini">
+                <div class="mini-title">Top categories</div>
+                <div class="bars" aria-hidden="true">
+                  <div class="bar"><span>Dining</span><i style="width: 62%"></i></div>
+                  <div class="bar"><span>Groceries</span><i style="width: 41%"></i></div>
+                  <div class="bar"><span>Subscriptions</span><i style="width: 28%"></i></div>
+                  <div class="bar"><span>Travel</span><i style="width: 19%"></i></div>
+                </div>
+              </div>
+              <div class="tips">
+                <div class="mini-title">This month’s tips</div>
+                <ul role="list">
+                  <li>Cancel 2 duplicate subscriptions (save ~$24/mo).</li>
+                  <li>Dining is trending up — set a weekly cap of $70.</li>
+                  <li>Pay $120 extra to reduce interest next cycle.</li>
+                </ul>
+              </div>
+              <div class="preview-foot">
+                <span class="muted">Export: CSV • Google Sheets • Notion</span>
+                <span class="muted">Privacy-first processing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container trust">
+          <p class="trust-label">Designed for clarity — not spreadsheets.</p>
+          <div class="trust-row" aria-label="Key capabilities">
+            <div class="trust-item">
+              <span class="trust-ic" aria-hidden="true">PDF</span>
+              Statement parsing
+            </div>
+            <div class="trust-item">
+              <span class="trust-ic" aria-hidden="true">AI</span>
+              Smart categorization
+            </div>
+            <div class="trust-item">
+              <span class="trust-ic" aria-hidden="true">TIP</span>
+              Actionable guidance
+            </div>
+            <div class="trust-item">
+              <span class="trust-ic" aria-hidden="true">BAL</span>
+              Balance insights
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-head">
+            <h2>Built for statement reality</h2>
+            <p>
+              Credit card statements are messy: merchants are inconsistent, categories vary, and balances can be
+              confusing. Bill is designed to turn that chaos into a clean, useful summary.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature">
+              <h3>Automatic categorization that improves</h3>
+              <p>
+                AI labels each transaction (Dining, Groceries, Travel, Bills, etc.) and learns from your edits to
+                create durable rules for the future.
+              </p>
+              <ul role="list">
+                <li>Merchant normalization (e.g. “UBER *TRIP” → Uber)</li>
+                <li>Split ambiguous merchants by context</li>
+                <li>Custom categories and overrides</li>
+              </ul>
+            </article>
+
+            <article class="feature">
+              <h3>Actionable tips (not guilt)</h3>
+              <p>
+                Bill surfaces the few changes that matter most: subscription bloat, spend spikes, and low-effort
+                wins based on your actual statement.
+              </p>
+              <ul role="list">
+                <li>Spot recurring charges and trial traps</li>
+                <li>Weekly caps and “safe-to-cut” suggestions</li>
+                <li>Paydown guidance to reduce interest</li>
+              </ul>
+            </article>
+
+            <article class="feature">
+              <h3>Balance clarity & due-date focus</h3>
+              <p>
+                See the difference between statement balance and current balance, track minimum due, and get reminders
+                for the dates that matter.
+              </p>
+              <ul role="list">
+                <li>Statement vs current balance explained</li>
+                <li>Minimum due & due date highlights</li>
+                <li>Utilization estimate and trend</li>
+              </ul>
+            </article>
+
+            <article class="feature">
+              <h3>Works from PDFs you already have</h3>
+              <p>
+                No bank login required. Upload your end-of-month statement PDF and get insights fast. Export results to
+                your favorite tools.
+              </p>
+              <ul role="list">
+                <li>PDF parsing with layout awareness</li>
+                <li>Exports: CSV + spreadsheet-friendly</li>
+                <li>Multi-card support (coming soon)</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="how">
+        <div class="container">
+          <div class="section-head">
+            <h2>How it works</h2>
+            <p>
+              A simple flow: upload → parse → categorize → explain. In the real app, the model extracts the statement’s
+              tables, normalizes merchants, assigns categories, and generates tips from your trends.
+            </p>
+          </div>
+
+          <ol class="steps" role="list">
+            <li class="step">
+              <div class="step-num" aria-hidden="true">1</div>
+              <div class="step-body">
+                <h3>Upload your statement PDF</h3>
+                <p>Drag & drop the end-of-month statement. (You can also upload CSV later.)</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="step-num" aria-hidden="true">2</div>
+              <div class="step-body">
+                <h3>AI parses transactions & balances</h3>
+                <p>We extract charges, payments, fees, due dates, and balances into clean structured data.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="step-num" aria-hidden="true">3</div>
+              <div class="step-body">
+                <h3>Categories + explainable rationale</h3>
+                <p>Every transaction gets a category plus “why” signals you can correct and teach.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="step-num" aria-hidden="true">4</div>
+              <div class="step-body">
+                <h3>Tips you can act on today</h3>
+                <p>Recurring charges, spikes, and paydown suggestions — summarized in a short checklist.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="demo">
+        <div class="container">
+          <div class="section-head">
+            <h2>Interactive demo (mock)</h2>
+            <p>
+              Drop any PDF here to preview the experience. This demo does not upload or parse your file — it shows a
+              realistic example output.
+            </p>
+          </div>
+
+          <div class="demo-grid">
+            <div class="demo-left">
+              <div class="dropzone" data-dropzone>
+                <input class="file" type="file" accept="application/pdf" data-file-input aria-label="Choose a PDF" />
+                <div class="dropzone-inner">
+                  <div class="dz-icon" aria-hidden="true">⬇</div>
+                  <div class="dz-title">Drag & drop a statement PDF</div>
+                  <div class="dz-sub">or <span class="dz-link" data-pick-file>choose a file</span></div>
+                  <div class="dz-meta">Demo only • No upload • No account</div>
+                </div>
+              </div>
+
+              <div class="demo-actions">
+                <button class="btn btn-small" type="button" data-run-demo>Run demo</button>
+                <button class="btn btn-small btn-ghost" type="button" data-reset-demo>Reset</button>
+              </div>
+
+              <div class="status" aria-live="polite" aria-atomic="true" data-status>
+                Ready.
+              </div>
+            </div>
+
+            <div class="demo-right">
+              <div class="panel">
+                <div class="panel-head">
+                  <h3>Balances</h3>
+                  <div class="panel-sub">Clear definitions — no surprises</div>
+                </div>
+                <div class="balances" data-balances>
+                  <div class="balance-row">
+                    <div class="balance-k">Statement balance</div>
+                    <div class="balance-v" data-statement-balance>—</div>
+                  </div>
+                  <div class="balance-row">
+                    <div class="balance-k">Minimum due</div>
+                    <div class="balance-v" data-min-due>—</div>
+                  </div>
+                  <div class="balance-row">
+                    <div class="balance-k">Due date</div>
+                    <div class="balance-v" data-due-date>—</div>
+                  </div>
+                  <div class="balance-row">
+                    <div class="balance-k">Utilization (est.)</div>
+                    <div class="balance-v" data-util>—</div>
+                  </div>
+                  <p class="muted small">
+                    Utilization shown is a demo estimate. Real results depend on credit limit and timing.
+                  </p>
+                </div>
+              </div>
+
+              <div class="panel">
+                <div class="panel-head">
+                  <h3>Categories</h3>
+                  <div class="panel-sub">Spending breakdown by merchant signals</div>
+                </div>
+                <div class="category-list" data-categories>
+                  <div class="placeholder">Run the demo to see categorized totals.</div>
+                </div>
+              </div>
+
+              <div class="panel">
+                <div class="panel-head">
+                  <h3>Actionable tips</h3>
+                  <div class="panel-sub">Small changes that add up</div>
+                </div>
+                <ul class="tips-list" role="list" data-tips>
+                  <li class="placeholder">Run the demo to see tips based on statement patterns.</li>
+                </ul>
+              </div>
+
+              <div class="panel">
+                <div class="panel-head">
+                  <h3>Sample transactions</h3>
+                  <div class="panel-sub">What the parser extracts</div>
+                </div>
+                <div class="tx-table" role="region" aria-label="Sample transactions table">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th scope="col">Date</th>
+                        <th scope="col">Merchant</th>
+                        <th scope="col">Category</th>
+                        <th scope="col" class="num">Amount</th>
+                      </tr>
+                    </thead>
+                    <tbody data-transactions>
+                      <tr>
+                        <td colspan="4" class="placeholder">Run the demo to populate transactions.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="pricing">
+        <div class="container">
+          <div class="section-head">
+            <h2>Simple pricing</h2>
+            <p>Start free. Upgrade when you want multi-card support, exports, and deeper insights.</p>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="price">
+              <div class="price-top">
+                <h3>Free</h3>
+                <p class="price-tag">$0</p>
+                <p class="muted">Try the core flow</p>
+              </div>
+              <ul role="list">
+                <li>1 statement / month</li>
+                <li>Basic categories</li>
+                <li>Balance snapshot</li>
+              </ul>
+              <a class="btn btn-ghost" href="#waitlist">Join waitlist</a>
+            </article>
+
+            <article class="price price-featured" aria-label="Most popular plan">
+              <div class="price-badge">Most popular</div>
+              <div class="price-top">
+                <h3>Plus</h3>
+                <p class="price-tag">$6<span class="muted">/mo</span></p>
+                <p class="muted">For consistent tracking</p>
+              </div>
+              <ul role="list">
+                <li>Unlimited statements</li>
+                <li>Smarter categorization + rules</li>
+                <li>Recurring charge detection</li>
+                <li>Exports (CSV / Sheets)</li>
+              </ul>
+              <a class="btn" href="#waitlist">Get early access</a>
+            </article>
+
+            <article class="price">
+              <div class="price-top">
+                <h3>Pro</h3>
+                <p class="price-tag">$12<span class="muted">/mo</span></p>
+                <p class="muted">For power users</p>
+              </div>
+              <ul role="list">
+                <li>Multi-card + household</li>
+                <li>Category budgets & alerts</li>
+                <li>Utilization & paydown planner</li>
+                <li>Priority parsing & support</li>
+              </ul>
+              <a class="btn btn-ghost" href="#waitlist">Join waitlist</a>
+            </article>
+          </div>
+          <p class="fineprint center">
+            Prices shown are placeholders for the concept stage. You’ll be notified before any billing exists.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-head">
+            <h2>FAQ</h2>
+            <p>Common questions about PDFs, AI categorization, and privacy.</p>
+          </div>
+
+          <div class="faq">
+            <details>
+              <summary>Will you need my bank login?</summary>
+              <p>
+                No. The concept is built around your monthly statement PDF. That means you can get value without linking
+                an account.
+              </p>
+            </details>
+            <details>
+              <summary>How accurate is AI categorization?</summary>
+              <p>
+                Accuracy is high for common merchants, but no system is perfect. Bill is designed to be
+                <strong>correctable</strong>: your edits become rules for next time.
+              </p>
+            </details>
+            <details>
+              <summary>What data do you extract from the PDF?</summary>
+              <p>
+                Transactions (date, merchant, amount), statement totals, minimum due, due date, and balance fields when
+                present. The demo on this page uses sample data.
+              </p>
+            </details>
+            <details>
+              <summary>Is my statement data private?</summary>
+              <p>
+                The goal is privacy-first processing with clear controls. This page is just a concept landing page, but
+                the product vision includes encryption, minimal retention, and export-only modes.
+              </p>
+            </details>
+            <details>
+              <summary>Can I export data to spreadsheets?</summary>
+              <p>Yes — CSV and spreadsheet-friendly exports are part of the plan.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-cta" id="waitlist">
+        <div class="container cta">
+          <div class="cta-copy">
+            <h2>Be first to try Bill</h2>
+            <p>
+              Join the waitlist to get early access, share a sample statement (optional), and help shape the features
+              you want most.
+            </p>
+            <ul role="list" class="cta-bullets">
+              <li>Early access + discounts</li>
+              <li>Influence categories & tips</li>
+              <li>Priority support for your card format</li>
+            </ul>
+          </div>
+
+          <form class="waitlist" data-waitlist>
+            <label class="label" for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              class="input"
+              type="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            />
+            <label class="label" for="role">What best describes you?</label>
+            <select id="role" name="role" class="input">
+              <option value="personal">Personal budgeting</option>
+              <option value="family">Household / shared cards</option>
+              <option value="business">Small business</option>
+              <option value="advisor">Finance coach / advisor</option>
+            </select>
+            <label class="label" for="note">What do you want help with most? (optional)</label>
+            <textarea
+              id="note"
+              name="note"
+              class="input"
+              rows="3"
+              placeholder="e.g., subscriptions, dining, paydown plan, due-date reminders…"
+            ></textarea>
+            <button class="btn" type="submit">Join the waitlist</button>
+            <p class="fineprint">
+              No spam. You’ll only get product updates.
+              <span class="muted">This form is a demo and stores nothing beyond your browser.</span>
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img class="brand-mark" src="./assets/logo.svg" alt="" />
+            <span class="brand-name">Bill</span>
+          </div>
+          <p class="muted">
+            A concept landing page for an AI-powered credit card statement companion: categorize spend, get tips, and
+            understand balances.
+          </p>
+        </div>
+        <div class="footer-links" aria-label="Footer links">
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a href="#waitlist">Waitlist</a>
+        </div>
+        <div class="footer-legal">
+          <p class="muted small">
+            Bill is not affiliated with any bank or card issuer. This page is for idea exploration only.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" aria-atomic="true" hidden data-toast></div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
